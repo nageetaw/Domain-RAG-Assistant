@@ -1,0 +1,36 @@
+BUFFET MENU WITH COMPLETE RECIPES – INDIAN RESTAURANT
+
+This file contains our daily buffet offerings along with detailed
+preparation methods.
+
+1.  Veg Pulao Ingredients: Basmati rice, carrots, peas, beans, onions,
+    cumin, bay leaf, ghee, salt. Method: Heat ghee, add cumin and bay
+    leaf. Add onions and sauté. Add vegetables and washed rice. Add
+    water and cook until fluffy.
+
+2.  Chicken Curry Ingredients: Chicken, onions, tomatoes, ginger-garlic
+    paste, turmeric, chili powder, coriander, garam masala. Method: Fry
+    onions till golden. Add paste and spices. Add tomatoes and cook till
+    oil separates. Add chicken and simmer till tender.
+
+3.  Paneer Butter Masala Paneer cubes cooked in tomato-cashew gravy with
+    butter and cream.
+
+4.  Chole Masala Soaked and boiled chickpeas cooked in onion-tomato
+    gravy with spices.
+
+5.  Rajma Curry Kidney beans cooked slowly in spiced gravy.
+
+6.  Plain Rice and Jeera Rice Steamed basmati rice flavored with cumin
+    for jeera rice.
+
+7.  Chapati and Butter Naan Freshly made on tawa and tandoor.
+
+8.  Raita Curd mixed with cucumber and spices.
+
+9.  Salad Counter Fresh cucumber, tomatoes, onion rings, lemon.
+
+10. Dessert Counter Gulab Jamun, Kheer, Ice Cream.
+
+Each buffet dish is prepared daily using high-quality ingredients and
+strict hygiene standards to maintain taste and consistency.
